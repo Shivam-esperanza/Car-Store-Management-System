@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Car -2/CarClassLibrary.csproj" />
+  <Project Path="CarShopGUI/CarShopGUI.csproj" />
+</Solution>
